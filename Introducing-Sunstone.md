@@ -16,6 +16,6 @@ The feature-level modularity offered by plugins makes writing large and complex 
 
 To solve these problems for Anvil Connect, we’ve created a library called [Sunstone](https://github.com/anvilresearch/sunstone) that implements plugin architecture for Nodejs. Sunstone aims to provide feature-level modularity, versioning, dependency and lifecycle management, component-level security, organizational conventions, and well-defined programming interfaces. 
 
-Sunstone’s internal design is inspired the Eclipse plugin model, and it’s API is modeled after AngularJS’ dependency injection. The former addresses application-level extensibility while the latter provides a programming interface that’s familiar and easy to learn.
+Sunstone’s internal design is inspired by the Eclipse plugin model, and it’s API is modeled after AngularJS’ dependency injection. The former addresses application-level extensibility while the latter provides a programming interface that’s familiar and easy to learn.
 
 We still have some work to do before Sunstone is 100% ready to use in Anvil Connect. But you can preview it right now and see how easy it is to create complex applications that your users can extend by creating plugins.
