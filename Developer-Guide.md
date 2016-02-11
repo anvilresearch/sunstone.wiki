@@ -369,7 +369,7 @@ In some cases it may be useful to create new *kinds* of components that have the
 For example, knowledge of Express routers is beyond the scope of Sunstone, but if you wanted to define a specialized factory method for registering routers, you could do it like so:
 
 ```javascript
-sunstone.plugin('server', {
+app.plugin('server', {
   version: '0.0.0'
 })
 .initializer(function (plugin) {
@@ -390,7 +390,7 @@ sunstone.plugin('server', {
 This makes a new plugin method called `router` that can be used as follows:
 
 ```javascript
-sunstone.plugin('other', {
+app.plugin('other', {
   version: '0.0.0'
 })
 .initializer(function (plugin) {
