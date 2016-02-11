@@ -424,7 +424,7 @@ injector.filter({ type: 'router' })
 ```javascript
 plugin.starter(function (injector, server) {
   injector
-    .find({ plugin: this.name, type: 'router' })
+    .filter({ plugin: this.name, type: 'router' })
     .values()
     .forEach(router => {
       router.mount(server)
